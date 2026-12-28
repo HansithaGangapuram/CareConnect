@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#f4f9ff">
+ <meta name="description" content="CareConnect helps organize hospital patient information, records, appointments and payments.">
+ <title>CareConnect | Your Health, Our Priority</title>
+ <link rel="icon" type="image/png" href="/sdes_logo.png">
+ <link rel="stylesheet" href="/home.css">
+ <script src="/home.js" defer></script>
+</head>
+<body>
+ <header class="site-header">
+  <nav class="site-nav container" aria-label="Main navigation">
+   <a class="brand" href="#home" aria-label="CareConnect home">
+    <span class="brand-mark" aria-hidden="true">✚</span>
+    <span>Care<span>Connect</span></span>
+   </a>
+   <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+   </button>
+   <div class="nav-links" id="navLinks">
+    <a class="nav-link active" href="#home">Home</a>
+    <a class="nav-link" href="#about">About</a>
+    <a class="nav-link" href="#departments">Departments</a>
+    <a class="nav-link" href="#features">Features</a>
+    <a class="nav-link" href="#contact">Contact</a>
+    <a class="nav-dashboard" href="/dashboard?section=dashboard" target="_top">Staff Login <span aria-hidden="true">↗</span></a>
+   </div>
+  </nav>
+ </header>
+
+ <main>
+  <section class="hero" id="home">
+   <div class="hero-inner container">
+    <div class="hero-copy reveal">
+     <p class="eyebrow"><span class="eyebrow-line"></span> Thoughtful care, connected</p>
+     <h1>Your Health,<br><span>Our Priority.</span></h1>
+     <h2>Smart Hospital Management.<br>Organized Patient Care.</h2>
+     <p class="hero-description">CareConnect simplifies hospital administration by providing an organized platform to manage patient information, medical records, appointments and payments efficiently.</p>
+     <div class="hero-actions">
+      <a class="button button-primary" href="/dashboard?section=dashboard" target="_top">Get Started <span aria-hidden="true">→</span></a>
+      <a class="button button-secondary" href="#departments"><span class="play-icon" aria-hidden="true">↓</span> Explore Services</a>
+     </div>
+     <div class="hero-note">
+      <span class="note-icon" aria-hidden="true">✓</span>
+      <span>One organized workspace for better-coordinated care</span>
+     </div>
+    </div>
+    <div class="hero-visual reveal">
+     <div class="hero-image-frame">
+      <img src="/careconnect_lobby.webp" alt="Bright, modern hospital lobby and reception" fetchpriority="high">
+     </div>
+     <div class="floating-card">
+      <span class="floating-icon" aria-hidden="true">✚</span>
+      <span><strong>Care, connected</strong><small>People first. Information organized.</small></span>
+     </div>
+     <div class="hero-orbit orbit-one"></div>
+     <div class="hero-orbit orbit-two"></div>
+    </div>
+   </div>
+   <div class="hero-bottom container">
+    <span>Patient information</span><i></i><span>Appointments</span><i></i><span>Care coordination</span>
+   </div>
+  </section>
+
+  <section class="section about-section" id="about">
+   <div class="container about-grid">
+    <div class="about-visual reveal">
+     <img src="/medical_team.webp" alt="Doctors and nurses standing together as a care team" loading="lazy">
+     <div class="image-caption"><span class="caption-mark">✚</span><span><strong>CareConnect</strong><small>Designed around organized care</small></span></div>
+     <span class="image-spark spark-one" aria-hidden="true">✳</span>
+     <span class="image-spark spark-two" aria-hidden="true">✚</span>
+    </div>
+    <div class="about-copy reveal">
+     <p class="eyebrow">A clearer way to care</p>
+     <h2 class="section-title">About <span>CareConnect</span></h2>
+     <p class="section-lead">CareConnect is a Hospital Patient Database Management System designed to simplify and improve hospital information management. It provides an organized platform to store, manage and retrieve patient details, medical history, diagnoses, treatments, appointments and payment records.</p>
+     <p class="body-copy">Built as an academic project, CareConnect brings essential hospital workflows into one approachable interface—helping staff find the information they need and spend less time navigating paperwork.</p>
+     <a class="text-link" href="/dashboard?section=dashboard" target="_top">Explore the dashboard <span aria-hidden="true">→</span></a>
+     <div class="about-points">
+      <div><span class="point-check">✓</span><span>Clear, organized patient records</span></div>
+      <div><span class="point-check">✓</span><span>Appointments and payments together</span></div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section departments-section" id="departments">
+   <div class="container">
+    <div class="section-heading reveal">
+     <div>
+      <p class="eyebrow">Care across specialties</p>
+      <h2 class="section-title">Explore our <span>departments</span></h2>
+     </div>
+     <p class="section-lead">A welcoming starting point for the services and specialties that support every stage of care.</p>
+    </div>
+    <div class="department-grid">
+     <article class="department-card reveal">
+      <div class="department-art art-general" aria-hidden="true">
+       <span class="art-number">01</span>
+       <img class="department-photo" src="/doctor_consult.webp" alt="" loading="lazy">
+       <svg viewBox="0 0 120 120"><circle class="art-disc" cx="60" cy="60" r="44"/><path d="M43 40v20a17 17 0 0 0 34 0V40M43 43a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm34 0a8 8 0 1 0 0-16 8 8 0 0 0 0 16ZM60 77v8a13 13 0 1 0 13-13h-4"/></svg>
+      </div>
+      <div class="department-copy"><h3>General Medicine</h3><p>Everyday care, checkups and support for overall wellbeing.</p><a href="/dashboard?section=dashboard" target="_top">Learn more <span aria-hidden="true">→</span></a></div>
+     </article>
+     <article class="department-card reveal">
+      <div class="department-art art-heart" aria-hidden="true">
+       <span class="art-number">02</span>
+       <img class="department-photo" src="/cardiology_care.webp" alt="" loading="lazy">
+       <svg viewBox="0 0 120 120"><circle class="art-disc" cx="60" cy="60" r="44"/><path d="M60 84 34 59c-17-19 10-39 26-18 16-21 43-1 26 18L60 84Z"/><path class="art-pulse" d="M32 62h16l8-14 11 27 8-14h14"/></svg>
+      </div>
+      <div class="department-copy"><h3>Cardiology</h3><p>Focused support for heart health and cardiovascular care.</p><a href="/dashboard?section=dashboard" target="_top">Learn more <span aria-hidden="true">→</span></a></div>
+     </article>
+     <article class="department-card reveal">
+      <div class="department-art art-neuro" aria-hidden="true">
+       <span class="art-number">03</span>
+       <img class="department-photo" src="/neurology_imaging.webp" alt="" loading="lazy">
+       <svg viewBox="0 0 120 120"><circle class="art-disc" cx="60" cy="60" r="44"/><path d="M60 33c-6-10-22-5-21 7-11 0-15 15-7 21-7 9-1 21 9 21 2 12 16 15 22 5 7 9 22 4 21-7 11-2 14-16 6-22 7-10 0-21-10-21-1-12-16-15-22-4l2 48V38m-12 9 11 7m-17 17 18-5m30-19-12 7m17 16-18-3m-7 12 7 8"/></svg>
+      </div>
+      <div class="department-copy"><h3>Neurology</h3><p>Specialized care for the brain, spine and nervous system.</p><a href="/dashboard?section=dashboard" target="_top">Learn more <span aria-hidden="true">→</span></a></div>
+     </article>
+     <article class="department-card reveal">
+      <div class="department-art art-bone" aria-hidden="true">
+       <span class="art-number">04</span>
+       <img class="department-photo" src="/orthopedics_care.webp" alt="" loading="lazy">
+       <svg viewBox="0 0 120 120"><circle class="art-disc" cx="60" cy="60" r="44"/><path d="M42 40a9 9 0 1 0-13 12l34 34a9 9 0 1 0 12-13L41 40Zm35 1a9 9 0 1 1 13 12L56 87a9 9 0 1 1-12-13l33-33Z"/></svg>
+      </div>
+      <div class="department-copy"><h3>Orthopedics</h3><p>Support for bone, joint and mobility-related concerns.</p><a href="/dashboard?section=dashboard" target="_top">Learn more <span aria-hidden="true">→</span></a></div>
+     </article>
+     <article class="department-card reveal">
+      <div class="department-art art-kids" aria-hidden="true">
+       <span class="art-number">05</span>
+       <img class="department-photo" src="/pediatrics_care.webp" alt="" loading="lazy">
+       <svg viewBox="0 0 120 120"><circle class="art-disc" cx="60" cy="60" r="44"/><path d="M38 52c0-15 10-25 22-25s22 10 22 25v12c0 15-10 25-22 25S38 79 38 64V52Z"/><path d="M38 53c7 0 13-5 16-12 7 7 16 11 28 11M49 61h.1m22 0h.1m-15 14c3 3 7 3 10 0m-6 28v-8m-19 10h38"/></svg>
+      </div>
+      <div class="department-copy"><h3>Pediatrics</h3><p>Attentive, family-centered care for infants and children.</p><a href="/dashboard?section=dashboard" target="_top">Learn more <span aria-hidden="true">→</span></a></div>
+     </article>
+     <article class="department-card reveal">
+      <div class="department-art art-emergency" aria-hidden="true">
+       <span class="art-number">06</span>
+       <img class="department-photo" src="/emergency_care.webp" alt="" loading="lazy">
+       <svg viewBox="0 0 120 120"><circle class="art-disc" cx="60" cy="60" r="44"/><path d="M54 31h12v19h19v12H66v19H54V62H35V50h19V31Z"/><circle cx="60" cy="60" r="38"/></svg>
+      </div>
+      <div class="department-copy"><h3>Emergency Care</h3><p>Urgent attention and coordinated support when it matters.</p><a href="/dashboard?section=dashboard" target="_top">Learn more <span aria-hidden="true">→</span></a></div>
+     </article>
+    </div>
+   </div>
+  </section>
+
+  <section class="section features-section" id="features">
+   <div class="container">
+    <div class="section-heading reveal">
+     <div><p class="eyebrow">Everything in one place</p><h2 class="section-title">Tools that make care <span>flow</span></h2></div>
+     <p class="section-lead">Simple tools help keep day-to-day patient administration clear and organized.</p>
+    </div>
+    <div class="feature-grid">
+     <article class="feature-card reveal"><img class="feature-photo" src="/doctor_consult.webp" alt="" loading="lazy"><span class="feature-icon icon-blue" aria-hidden="true">♙</span><h3>Patient Registration</h3><p>Easily register and store essential patient details.</p></article>
+     <article class="feature-card reveal"><img class="feature-photo" src="/patient_records.webp" alt="" loading="lazy"><span class="feature-icon icon-teal" aria-hidden="true">▤</span><h3>Patient Records</h3><p>Maintain patient information in an organized workspace.</p></article>
+     <article class="feature-card reveal"><img class="feature-photo" src="/appointment_management.webp" alt="" loading="lazy"><span class="feature-icon icon-purple" aria-hidden="true">◷</span><h3>Appointment Management</h3><p>Keep appointment schedules and statuses together.</p></article>
+     <article class="feature-card reveal"><img class="feature-photo" src="/neurology_imaging.webp" alt="" loading="lazy"><span class="feature-icon icon-coral" aria-hidden="true">♡</span><h3>Medical History</h3><p>Record diagnoses, treatment details and medical history.</p></article>
+     <article class="feature-card reveal"><img class="feature-photo" src="/payment_management.webp" alt="" loading="lazy"><span class="feature-icon icon-gold" aria-hidden="true">₹</span><h3>Payment Management</h3><p>Track payment amounts, methods and statuses.</p></article>
+     <article class="feature-card reveal"><img class="feature-photo" src="/medical_team.webp" alt="" loading="lazy"><span class="feature-icon icon-green" aria-hidden="true">⌕</span><h3>Quick Search</h3><p>Find patient information without searching through paperwork.</p></article>
+    </div>
+   </div>
+  </section>
+
+  <section class="why-section">
+   <div class="container why-grid">
+    <div class="why-intro reveal">
+     <p class="eyebrow eyebrow-light">Care that feels more organized</p>
+     <h2>Why choose<br><span>CareConnect?</span></h2>
+     <p>A focused, approachable tool for bringing essential hospital administration into one connected workspace.</p>
+     <a class="button button-light" href="/dashboard?section=dashboard" target="_top">Visit the dashboard <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="why-points">
+     <article class="why-point reveal"><span>01</span><div><h3>Easy to use</h3><p>A clear interface designed to make common tasks approachable.</p></div></article>
+     <article class="why-point reveal"><span>02</span><div><h3>Organized records</h3><p>Keep patient, appointment and payment information structured.</p></div></article>
+     <article class="why-point reveal"><span>03</span><div><h3>Faster retrieval</h3><p>Search and review saved details from one dashboard.</p></div></article>
+     <article class="why-point reveal"><span>04</span><div><h3>Less paperwork</h3><p>Reduce repetitive manual record-keeping in the demo workflow.</p></div></article>
+     <article class="why-point reveal"><span>05</span><div><h3>Consistent information</h3><p>Basic validation helps keep record details complete and accurate.</p></div></article>
+     <article class="why-point reveal"><span>06</span><div><h3>Sign-in gated workspace</h3><p>Patient management pages require a successful staff sign-in.</p></div></article>
+    </div>
+   </div>
+  </section>
+
+  <section class="cta-section">
+   <div class="container cta-banner reveal">
+    <div><p class="eyebrow eyebrow-light">Care, made clearer</p><h2>Better Management.<br>Better Patient Care.</h2><p>Experience a smarter way to organize hospital information.</p></div>
+    <a class="button button-light" href="/dashboard?section=dashboard" target="_top">Go to Dashboard <span aria-hidden="true">→</span></a>
+    <span class="cta-decoration" aria-hidden="true">✚</span>
+   </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+   <div class="container contact-grid">
+    <div class="contact-copy reveal">
+     <p class="eyebrow">We'd love to hear from you</p>
+     <h2 class="section-title">Get in <span>touch</span></h2>
+     <p class="section-lead">Contact details below are placeholders for your hospital to complete.</p>
+     <div class="contact-details">
+      <div class="contact-detail"><span class="detail-icon" aria-hidden="true">☎</span><div><small>Phone</small><strong>[Hospital contact number]</strong></div></div>
+      <div class="contact-detail"><span class="detail-icon" aria-hidden="true">✉</span><div><small>Email</small><strong>[Hospital email address]</strong></div></div>
+      <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌖</span><div><small>Address</small><strong>[Hospital address]</strong></div></div>
+     </div>
+    </div>
+    <form class="contact-form reveal" id="contactForm">
+     <h3>Send us a message</h3>
+     <label for="contactName">Your name</label>
+     <input id="contactName" name="name" autocomplete="name" placeholder="Enter your name" required>
+     <label for="contactEmail">Email address</label>
+     <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+     <label for="contactMessage">How can we help?</label>
+     <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message" required></textarea>
+     <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+     <p class="form-note" id="formNote" role="status" aria-live="polite">Demo contact form only; messages are not transmitted.</p>
+    </form>
+   </div>
+  </section>
+ </main>
+
+ <footer class="site-footer">
+  <div class="container footer-main">
+   <div class="footer-brand">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark" aria-hidden="true">✚</span><span>Care<span>Connect</span></span></a>
+    <p>A hospital patient database project for more organized information and connected care.</p>
+    <div class="footer-school"><img src="/sdes_logo.png" alt="" loading="lazy"><span>Sree Dattha Institute of Engineering and Technology</span></div>
+   </div>
+   <div class="footer-links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About CareConnect</a><a href="#features">Features</a><a href="/dashboard?section=dashboard" target="_top">Staff Dashboard</a></div>
+   <div class="footer-links"><h3>Departments</h3><a href="#departments">General Medicine</a><a href="#departments">Cardiology</a><a href="#departments">Neurology</a><a href="#departments">Emergency Care</a></div>
+   <div class="footer-links"><h3>Explore</h3><a href="#departments">All Departments</a><a href="#contact">Contact</a><a href="/dashboard?section=dashboard" target="_top">Staff Login</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© <span id="currentYear">2026</span> Hansitha. All rights reserved.</span><span>Academic prototype · Do not enter real patient information</span></div>
+ </footer>
+</body>
+</html>
